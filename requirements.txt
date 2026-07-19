@@ -1,0 +1,13 @@
+# Core pipeline (build_features.py, tune.py, train_predict.py)
+numpy==2.5.1
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+lightgbm==4.6.0
+optuna==4.9.0
+rdkit==2026.3.4
+
+# Experiments only (experiments/chemberta_embed.py, eval_chemberta.py).
+# Not needed to reproduce the final submission — install if you want to run them.
+# torch==2.13.0
+# transformers==5.14.1
